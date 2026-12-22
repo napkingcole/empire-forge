@@ -105,8 +105,9 @@ permalink: /download/
 
     {% if site.donate_url %}
     <div class="ef-note">
-      <p><i class="fa-solid fa-mug-hot" style="color:var(--crimson)"></i> Empire Forge is free, and always will be.
-        If it brought you some joy, you can <a href="{{ site.donate_url }}">buy me a coffee on Ko-fi</a> – entirely optional, and very much appreciated.</p>
+      <p><i class="fa-solid fa-heart" style="color:var(--crimson)"></i> Empire Forge is free, and always will be.
+        If it brought you some joy, see <a href="{{ '/contribute/' | relative_url }}">ways to contribute</a>: feedback and sharing help a lot, and you can support it on
+        {% if site.patreon_url %}<a href="{{ site.patreon_url }}">Patreon</a> or {% endif %}<a href="{{ site.donate_url }}">buy me a coffee on Ko-fi</a> – entirely optional, and very much appreciated.</p>
     </div>
     {% endif %}
   </div>

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Features - Empire Forge
-description: "A tour of Empire Forge's civ wizard: identity and appearance, tech tree, bonuses, unique units, unique techs, heroes and review."
+description: "A tour of Empire Forge's civ wizard: identity and appearance, the tech tree editor, unique units, bonuses, custom bonuses, unique techs, heroes and review."
 permalink: /features/
 ---
 <header class="ef-page-head">
@@ -20,68 +20,122 @@ permalink: /features/
         <div class="ef-tour-text">
           <p class="ef-section-label">Step 1 · Identity</p>
           <h2>Name it, dress it, give it a voice</h2>
-          <p>Name your civ and its tagline, then pick its look by clicking straight on the preview scene.</p>
+          <p>Name your civ and its tagline, then pick its look by clicking straight on the preview scene, or with the menus beneath it.</p>
           <ul>
-            <li>Architecture, castle and wonder</li>
-            <li>Monk appearance and starting scout</li>
-            <li>Spoken language, with a sample you can play before choosing</li>
+            <li>Architecture, castle, wonder and Monastery, and building art that changes with each age or keeps one look all game</li>
+            <li>Monk, villager, king, trade cart and waypoint flag</li>
+            <li>Any land unit as the starting scout</li>
+            <li>Spoken language from every civ in the game, Chronicles included, with a sample to play before choosing</li>
           </ul>
         </div>
-        <div class="ef-shot"><img src="{{ '/assets/img/shots/identity.webp' | relative_url }}" alt="The identity and appearance step" loading="lazy" width="1059" height="1200"></div>
-      </div>
-
-      <div class="ef-tour-row" id="bonuses">
-        <div class="ef-tour-text">
-          <p class="ef-section-label">Steps 2–3 · Bonuses</p>
-          <h2>Civ bonuses and a team bonus</h2>
-          <p>Browse and filter the full bonus catalog by category and click a card to take it. Many bonuses can be scaled - make the Byzantine discount bigger, or a cavalry bonus smaller.</p>
-          <ul>
-            <li>Bonuses from every civilization, including the Chronicles civs where they work with ordinary units</li>
-            <li><strong>Custom bonuses:</strong> pick a target - a unit group, a unit line, one unit and its upgrades, a villager job, a building, an age or a tech - and stack effects like "+20% HP, +2 pierce armor"</li>
-            <li>Civilization-wide cards: a higher population limit, or extra resources at the start or on reaching an age</li>
-            <li>Effects down to minimum range, blast radius, conversion speed and population space on buildings</li>
-            <li>Save custom cards to your library and share them as files</li>
-          </ul>
-        </div>
-        <div class="ef-shot"><img src="{{ '/assets/img/shots/bonuses.webp' | relative_url }}" alt="The civilization bonus catalog" loading="lazy" width="816" height="1200"></div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/identity.webp' | relative_url }}" alt="The identity and appearance step" loading="lazy" width="1200" height="675"></div>
       </div>
 
       <div class="ef-tour-row" id="tech-tree">
         <div class="ef-tour-text">
-          <p class="ef-section-label">Step 4 · Tech tree</p>
-          <h2>The tech tree you already know</h2>
-          <p>Click any unit, building or technology to switch it on or off - the same layout as the in-game tech tree, courtesy of <a href="https://siegeengineers.org/">Siege Engineers</a>.</p>
+          <p class="ef-section-label">Step 2 · Tech tree</p>
+          <h2>The tech tree you know, now an editor</h2>
+          <p>The same layout as the in-game tech tree, courtesy of <a href="https://siegeengineers.org/">Siege Engineers</a>. Click any unit, building or technology to open its panel; Shift-click to switch it on or off.</p>
           <ul>
-            <li>Add regional units like Elephant Archers, Battle Elephants or Camels</li>
-            <li>Take as many units as you like: when two share a button, choose which one moves to the building's second page</li>
+            <li>Edit stats: hit points, attack, armour, range, speed, cost, train time, accuracy and more, shown with your cards and fully upgraded</li>
+            <li>Rename units, give them another civ's look, and make anything arrive an age earlier or later</li>
+            <li>Train a unit at more than one building, let soldiers build, and let villagers drop off at any building</li>
+            <li>The game's special buildings: Krepost, Donjon, Harbor, Fortified Church, Feitoria, Caravanserai, Pastures, City Walls and Fort Walls</li>
+            <li>Unique ships at the Dock, and your choice of siege ship</li>
           </ul>
         </div>
-        <div class="ef-shot"><img src="{{ '/assets/img/shots/tech-tree.webp' | relative_url }}" alt="The tech tree editor" loading="lazy" width="1200" height="1043"></div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/tech-tree.webp' | relative_url }}" alt="The tech tree editor with a unit's stat panel" loading="lazy" width="1200" height="675"></div>
+      </div>
+
+      <div class="ef-tour-row" id="add-unit">
+        <div class="ef-tour-text">
+          <p class="ef-section-label">Step 2 · Tech tree</p>
+          <h2>Add any unit, extend any line</h2>
+          <p>Each building's "+" gives it a new unit line, up to two tiers an age.</p>
+          <ul>
+            <li>The game's regional units join as the real thing: Genitour, Condottiero, Temple Guard, Caravel and more</li>
+            <li>Any other unit is a copy you can change, even ones no civ trains, like the War Dog or Ninja, plus Chronicles units, scenario units and heroes</li>
+            <li>Add an upgrade after a line's last unit, or swap one out: the Savar for the Paladin</li>
+            <li><strong>Your Units:</strong> save lines and unique units, reuse them in other civs, and share them as files</li>
+          </ul>
+        </div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/add-unit.webp' | relative_url }}" alt="The Add a Unit picker" loading="lazy" width="1200" height="675"></div>
       </div>
 
       <div class="ef-tour-row" id="unique-unit">
         <div class="ef-tour-text">
-          <p class="ef-section-label">Steps 5–8 · Unique unit, techs &amp; heroes</p>
-          <h2>Your castle, your rules</h2>
-          <p>Choose a unique unit from the game or a custom base unit, see its live stats, and override its name, cost, stats or Elite upgrade cost.</p>
+          <p class="ef-section-label">Step 2 · Unique units</p>
+          <h2>Two unique units, your rules</h2>
+          <p>Your unique units live at the Castle in the tech tree, and are edited there tier by tier, like any other unit.</p>
           <ul>
-            <li>Castle and Imperial unique techs from the full roster, or composed from bonus effects</li>
-            <li>Optional heroes, one at a time, retrainable when they fall</li>
-            <li>Chronicles Castle units - Immortal, Strategos, Companion Cavalry and more - can be your unique unit; second unique units and the other Chronicles units are unlock cards</li>
+            <li>Any unique unit as your own, the Chronicles Castle units included, and a second one with its own Elite upgrade</li>
+            <li>Traits: Attack Ignores Armor, Defensive Charge, auras, bleed or slow on hit, charge attacks</li>
+            <li>An Elite with its own look and stats, or no Elite upgrade at all</li>
+            <li>The Krepost and Donjon train them too</li>
           </ul>
         </div>
-        <div class="ef-shot"><img src="{{ '/assets/img/shots/unique-unit.webp' | relative_url }}" alt="The unique unit picker with live stats" loading="lazy" width="1200" height="1116"></div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/unique-unit.webp' | relative_url }}" alt="Both unique units at the Castle and the Krepost" loading="lazy" width="1200" height="675"></div>
+      </div>
+
+      <div class="ef-tour-row" id="bonuses">
+        <div class="ef-tour-text">
+          <p class="ef-section-label">Steps 3–4 · Bonuses</p>
+          <h2>Civ bonuses and a team bonus</h2>
+          <p>Browse and filter the full bonus catalog by category and click a card to take it. Many bonuses can be scaled - make the Byzantine discount bigger, or a cavalry bonus smaller.</p>
+          <ul>
+            <li>Bonuses from every civilization, including the Chronicles civs where they work with ordinary units</li>
+            <li>Standard, Condensed or Text-only card views, with each card's source civ on it</li>
+          </ul>
+        </div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/bonuses.webp' | relative_url }}" alt="The civilization bonus catalog" loading="lazy" width="1200" height="675"></div>
+      </div>
+
+      <div class="ef-tour-row" id="custom-bonuses">
+        <div class="ef-tour-text">
+          <p class="ef-section-label">Custom bonuses</p>
+          <h2>Write the bonus the catalog doesn't have</h2>
+          <p>Pick a target - a unit group, a unit line, one unit and its upgrades, a villager job, a building, techs or the whole civilization - and stack effects like "+20% HP, +2 pierce armor".</p>
+          <ul>
+            <li>Start from an age, grow each age, count each relic, or wait until a building is up or a tech is researched</li>
+            <li>Auras that boost nearby allies or weaken nearby enemies</li>
+            <li>Extra arrows, longer melee reach, bonus damage against any armour class or building, damage over time, slow on hit, attack delay</li>
+            <li>Villagers who produce a second resource as they work, a higher population limit, or extra resources at the start or on reaching an age</li>
+            <li>Use them as civ bonuses, team bonuses or inside a unique tech, and share them as files</li>
+          </ul>
+        </div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/custom-bonus.webp' | relative_url }}" alt="The custom bonus editor" loading="lazy" width="720" height="1080"></div>
+      </div>
+
+      <div class="ef-tour-row" id="unique-techs">
+        <div class="ef-tour-text">
+          <p class="ef-section-label">Steps 5–7 · Unique techs &amp; a hero</p>
+          <h2>Your castle's research</h2>
+          <p>Castle and Imperial unique techs from the full roster, or composed from bonus effects and your own custom bonuses, with their own name, cost and research time.</p>
+          <ul>
+            <li>An optional hero, one at a time, retrainable when it falls</li>
+            <li>On the Review step, when units share a training button, choose which one stays on the first page and see both pages of each building</li>
+          </ul>
+        </div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/button-layout.webp' | relative_url }}" alt="The button layout picker" loading="lazy" width="1200" height="675"></div>
       </div>
 
       <div class="ef-tour-row" id="review">
         <div class="ef-tour-text">
-          <p class="ef-section-label">Step 9 · Review</p>
+          <p class="ef-section-label">Step 8 · Review</p>
           <h2>Check it, save it, build it</h2>
-          <p>A full summary of the civ before you save it as a <code>.civbuilder.json</code> file. Combine as many civs as you like into a single mod, and the builder warns you before building if anything needs your attention.</p>
-          <p><strong>View Civ</strong> lays a civ out as one in-game-style card - bonuses, unique unit, techs, team bonus and tech tree - to post on Discord as an image, PDF, Markdown or text.</p>
-          <p>Already have civs from KrakenMeister's builder? <strong>Convert KM Civ</strong> imports them so you can keep editing.</p>
+          <p>A full summary of the civ before you save it as a <code>.civbuilder.json</code> file. <strong>Fully-upgraded stats</strong> show every unit as it would be in a Post-Imperial game, with each number broken down into the techs, bonuses and unique techs that produce it.</p>
+          <p>Combine as many civs as you like into a single mod, and the builder warns you before building if anything needs your attention. Already have civs from KrakenMeister's builder? <strong>Convert KM Civ</strong> imports them so you can keep editing.</p>
         </div>
-        <div class="ef-shot"><img src="{{ '/assets/img/shots/review.webp' | relative_url }}" alt="The review and save step" loading="lazy" width="1200" height="1076"></div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/stats.webp' | relative_url }}" alt="Fully-upgraded stats on the Review step" loading="lazy" width="1200" height="675"></div>
+      </div>
+
+      <div class="ef-tour-row" id="view-civ">
+        <div class="ef-tour-text">
+          <p class="ef-section-label">View Civ</p>
+          <h2>Show it off</h2>
+          <p><strong>View Civ</strong> lays a civ out as one in-game-style card - bonuses, unique units, techs, team bonus and tech tree - to post on Discord as an image, PDF, Markdown or text.</p>
+        </div>
+        <div class="ef-shot"><img src="{{ '/assets/img/shots/view-civ.webp' | relative_url }}" alt="The View Civ card" loading="lazy" width="1200" height="675"></div>
       </div>
 
     </div>

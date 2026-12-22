@@ -1,0 +1,67 @@
+---
+layout: default
+title: Contribute - Empire Forge
+description: "Ways to help Empire Forge grow: use it, send feedback, share it with friends, or support it on Patreon or Ko-fi."
+permalink: /contribute/
+---
+<header class="ef-page-head">
+  <div class="ef-container">
+    <p class="ef-section-label">Contribute</p>
+    <h1>Help Empire Forge grow</h1>
+    <p>Empire Forge is free, and it always will be. Here are a few ways to help, starting with the free options.</p>
+  </div>
+</header>
+
+<section class="ef-section-plain">
+  <div class="ef-container narrow ef-prose">
+    <h2 id="use">Use it</h2>
+    <p>
+      Build civs, play them, and build more. Every civ someone plays is a test the game itself runs, and the strange
+      combinations people come up with find problems no test of mine ever would!
+    </p>
+
+    <h2 id="feedback">Provide feedback</h2>
+    <p>
+      When something doesn't work the way the card says, or you have an idea, let me know on the
+      <a href="{{ site.discord_server_url }}">Empire Forge Discord</a> or in a <a href="{{ site.issues_url }}">GitHub issue</a>.
+      Attaching your civ's <code>.civbuilder.json</code> file (from <strong>Save Civilization</strong> on the Review step)
+      is the most useful thing you can send with your feedback: it lets me rebuild exactly what you built.
+    </p>
+
+    <h2 id="share">Share it</h2>
+    <p>
+      Show a friend, post a civ you're proud of, or play one against your group. More players means more ideas and
+      more bugs found and addressed!
+    </p>
+  </div>
+</section>
+
+<section class="ef-section-plaster">
+  <div class="ef-container">
+    <p class="ef-section-label">Going further</p>
+    <div class="ef-dl-grid">
+      {% if site.patreon_url %}
+      <div class="ef-dl-card featured">
+        <h2><i class="fa-brands fa-patreon"></i>Become a Patron</h2>
+        <p>
+          Patrons support Empire Forge month to month, and help shape the direction of future releases.
+          The tiers and what each one includes are on the Patreon page.
+        </p>
+        <a class="ef-btn ef-btn-primary" href="{{ site.patreon_url }}"><i class="fa-brands fa-patreon"></i>Visit Patreon</a>
+      </div>
+      {% endif %}
+      {% if site.donate_url %}
+      <div class="ef-dl-card">
+        <h2><i class="fa-solid fa-mug-hot"></i>Buy me a coffee</h2>
+        <p>A one-time tip on Ko-fi, if that suits you better.</p>
+        <a class="ef-btn ef-btn-outline" href="{{ site.donate_url }}"><i class="fa-solid fa-mug-hot"></i>Tip on Ko-fi</a>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="ef-cta-section">
+  <h2>Thank you for playing.</h2>
+  <p>Questions or ideas? Join the <a href="{{ site.discord_server_url }}">Empire Forge Discord</a>.</p>
+</section>
